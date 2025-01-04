@@ -1,7 +1,3 @@
-Here's a comprehensive GitHub Wiki page draft explaining how the IRIS-Android app works:
-
----
-
 # How IRIS-Android Works
 
 The IRIS-Android application is a powerful tool designed to seamlessly integrate local machine learning model execution with an intuitive Android interface. Below is an overview of its core functionality and architecture.
