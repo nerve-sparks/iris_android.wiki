@@ -116,8 +116,3 @@ Here’s a high-level directory and file structure:
 
 ---
 
-For more details, refer to the [[Project Wiki](https://github.com/nerve-sparks/iris_android/wiki)](https://github.com/nerve-sparks/iris_android/wiki).
-
----
-
-Let me know if you'd like any additional details or adjustments!
